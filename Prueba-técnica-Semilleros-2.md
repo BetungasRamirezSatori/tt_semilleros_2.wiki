@@ -8,6 +8,7 @@ El sistema deberá contar con el alta de libros y editoriales, generación de ti
 El diseño deberá ser responsivo (Bootstrap, vuetify).
 En la plantilla del proyecto se encuentra un ejemplo puedes seguir sobre ese o cambiarlo, es a tu preferencia.
 Durante el desarrollo del sistema se deberá realizar migraciones, seeders, factories (opcional), modelos, controladores y rutas (laravel); también se calificará el uso de Vue y aplicación de los principios SOLID.
+_Se deben de llenar todas las tablas_
 
 </p>
 </details>
