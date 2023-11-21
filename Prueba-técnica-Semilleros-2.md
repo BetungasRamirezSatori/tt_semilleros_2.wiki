@@ -36,3 +36,12 @@ npm run watch
 ```
 </p>
 </details>
+<details>
+<summary><h2>Base de datos<h2></summary>
+<p>
+
+[ER_DB](https://drive.google.com/file/d/10tIspvpLl1uDcv8vwYlNkth9AcIRZkC3/view?usp=sharing)
+
+</p>
+</details>
+
