@@ -4,9 +4,9 @@
 <p>
 
 ### Crear un sistema administrador (Solo CRUDs)
-El sistema deberá contar con el alta de libros y editoriales, generación de ticket y catálogo de libros, adicionalmente se deberá permitir realizar búsqueda por título, categoría y editorial. 
-El diseño deberá ser responsivo (Bootstrap), adicionalmente se compartirá el diseño deseado 
-(se permitirá mejoras) como guía.
+El sistema deberá contar con el alta de libros y editoriales, generación de ticket (préstamo de libro a cliente) y catálogo de libros, adicionalmente se deberá permitir realizar búsqueda por título, categoría y editorial. 
+El diseño deberá ser responsivo (Bootstrap, vuetify).
+En la plantilla del proyecto se encuentra un ejemplo puedes seguir sobre ese o cambiarlo, es a tu preferencia.
 Durante el desarrollo del sistema se deberá realizar migraciones, seeders, factories (opcional), modelos, controladores y rutas (laravel); también se calificará el uso de Vue y aplicación de los principios SOLID.
 
 </p>
