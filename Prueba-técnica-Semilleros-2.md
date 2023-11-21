@@ -34,6 +34,7 @@ npm run dev
 ``` bash
 npm run watch
 ```
+* Recuarda que tienes que tener instalado xampp version de php 8.1, composer y en el proyecto en el .env colocar la base de datos que creaste para el proyecto
 </p>
 </details>
 <details>
